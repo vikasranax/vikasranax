@@ -730,7 +730,7 @@ def year_chart(per_year, x0, base_y, w, h):
 
 
 def render_text(stats):
-    contacts = [("Google Developer", USERNAME), ("X (Twitter)", f"@{USERNAME}"),
+    contacts = [("Google Developer", USERNAME), ("X (Twitter)", USERNAME),
                 ("Email", f"{USERNAME}@yahoo.com"), ("Google Play", USERNAME)]
     left = [T(60, 84, escape(stats["name"]), 44, CREAM, 600, DISP, extra="letter-spacing='.5'"),
             T(60, 112, "कृत्य । सहिष्णुता । मोक्षः", 14, SUB)]
